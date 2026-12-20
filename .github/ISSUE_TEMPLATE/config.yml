@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discuss the plan, the codebook or a school's wording
+    url: https://github.com/nicholaskarlson/econ-ideas/discussions
+    about: Questions, evidence and proposed wording go in Discussions.

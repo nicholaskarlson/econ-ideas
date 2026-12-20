@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this plan, codebook or data, please cite it as below."
+title: "econ-ideas: How Widely Each School of Economic Thought Is Taught and Held"
+version: "0.1 (plan)"
+authors:
+  - family-names: Karlson
+    given-names: Nicholas Elliott
+publisher:
+  name: NEKpress
+license: CC-BY-4.0
+keywords:
+  - schools of economic thought
+  - economic education
+  - measurement plan
+  - codebook
+  - pre-registration
+# doi: add the Zenodo concept DOI here when it is reserved

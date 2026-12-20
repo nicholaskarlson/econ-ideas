@@ -1,0 +1,16 @@
+name: A specific error
+description: A wrong figure, a broken link, or a typo in a file.
+labels: ["error"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: File and line
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and your source for the correction
+    validations:
+      required: true

@@ -1,0 +1,46 @@
+title: "[School] "
+labels: ["school-wording"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose wording for a statement in data/codebook.csv that your school's defenders would sign, or a new statement. Please point to a page of a work by the school's own writers.
+  - type: dropdown
+    id: school
+    attributes:
+      label: Which school?
+      options:
+        - Public backstop
+        - Free banking and private order
+        - Monetarist
+        - Keynesian
+        - Austrian
+        - Public choice
+        - Modern Monetary Theory
+    validations:
+      required: true
+  - type: input
+    id: statement
+    attributes:
+      label: Which statement? (its id, e.g. A2, or "new")
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Your proposed wording, and why
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: A page of a work by the school's own writers that supports it
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: House rules
+      options:
+        - label: I have read the house rules (CODE_OF_CONDUCT.md).
+          required: true

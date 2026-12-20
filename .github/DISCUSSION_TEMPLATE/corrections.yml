@@ -1,0 +1,34 @@
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking. Please name the file and line, say what is wrong, and give a source anyone can find.
+  - type: input
+    id: where
+    attributes:
+      label: Where is the error?
+      description: The file and line, or the page of the guide, e.g. data/frames.csv line 5.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Your source
+      description: Author, title, date, page or table, and a web address if there is one.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: House rules
+      options:
+        - label: I have read the house rules (CODE_OF_CONDUCT.md).
+          required: true

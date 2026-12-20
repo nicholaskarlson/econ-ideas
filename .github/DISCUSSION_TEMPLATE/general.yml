@@ -1,0 +1,18 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions and comments about the plan. For an error, please use Corrections; for wording about a school, Describe your school.
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your question or comment
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: House rules
+      options:
+        - label: I have read the house rules (CODE_OF_CONDUCT.md).
+          required: true

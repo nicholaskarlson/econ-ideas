@@ -1,0 +1,24 @@
+id,school,statement,check_against,status
+C1,All schools (control),A collapse of money and banking is costly.,The series' schools page,draft
+C2,All schools (control),Banks are fragile.,The series' schools page,draft
+PB1,Public backstop,"Because banks fund long loans with deposits payable on demand, a run can bring down a bank that is sound.","Diamond and Dybvig, Journal of Political Economy 91 (1983)",draft
+PB2,Public backstop,"A lender that stands ready in a panic to lend freely, on good security, at a high rate, makes runs on sound banks less likely.","Bagehot, Lombard Street (1873)",draft
+PB3,Public backstop,Insuring deposits makes runs on insured banks less likely.,"Diamond and Dybvig, Journal of Political Economy 91 (1983)",draft
+FB1,Free banking and private order,"Many banking panics came largely from laws, such as rules that kept banks small and single-office or tied their notes to government bonds.","Selgin, The Theory of Free Banking (1988); White, Free Banking in Britain (1984)",draft
+FB2,Free banking and private order,Clearinghouses and competing banks can supply one another with cash in a crisis without a central bank.,"Selgin, The Theory of Free Banking (1988)",draft
+FB3,Free banking and private order,"Where banks may branch and issue notes backed by their own assets, panics are fewer.","White, Free Banking in Britain (1984)",draft
+M1,Monetarist,"Over periods of a few years, the quantity of money is the main influence on total spending.","Friedman and Schwartz, A Monetary History of the United States (1963)",draft
+M2,Monetarist,The deepest slumps have followed large falls in the quantity of money.,"Friedman and Schwartz, A Monetary History of the United States (1963)",draft
+M3,Monetarist,"A steady, announced rule for money does better on average than discretion.","Friedman and Schwartz (1963); Friedman, Essays in Positive Economics (1953)",draft
+K1,Keynesian,"Total spending can fall short of what the economy could produce, for long periods.","Keynes, The General Theory of Employment, Interest and Money (1936)",draft
+K2,Keynesian,Monetary and fiscal policy should lean against slumps and booms.,"Keynes, The General Theory (1936)",draft
+K3,Keynesian,"Easing early in a downturn, by monetary or fiscal means, shortens it.","Keynes, The General Theory (1936)",draft
+A1,Austrian,Credit created beyond what savers provide pushes interest rates below the rate that saving alone would set.,"Mises, The Theory of Money and Credit (1912; English 1934); Hayek, Prices and Production (1931)",draft
+A2,Austrian,"Such credit draws investment into long-lived projects that saving cannot complete, so the boom must be corrected.","Hayek, Prices and Production (1931)",draft
+A3,Austrian,Booms financed from saving end without a comparable bust.,"Hayek, Prices and Production (1931)",draft
+PC1,Public choice,"Officials and lawmakers respond to incentives, as buyers and sellers do.","Buchanan and Tullock, The Calculus of Consent (1962)",draft
+PC2,Public choice,"The rules that govern a public agency shape its decisions, whatever its stated aims.","Buchanan and Tullock, The Calculus of Consent (1962)",draft
+PC3,Public choice,Regulation tends to serve those who hold most power over the regulator.,"Stigler, Bell Journal of Economics and Management Science 2 (1971)",draft
+MMT1,Modern Monetary Theory,A government that issues its own currency cannot be forced to default on debts in that currency.,"Wray, Modern Money Theory (2012); Kelton, The Deficit Myth (2020)",draft
+MMT2,Modern Monetary Theory,"Such a government's spending is limited by the economy's real resources and by inflation, not by its tax revenue.","Wray, Modern Money Theory (2012); Kelton, The Deficit Myth (2020)",draft
+MMT3,Modern Monetary Theory,Spending paid for with new money raises prices first in the sectors whose capacity runs short.,"Kelton, The Deficit Myth (2020)",draft

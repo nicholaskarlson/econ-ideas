@@ -1,0 +1,32 @@
+title: "[Evidence] "
+labels: ["evidence"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your own counts, a better source, or a measure the plan leaves out. Please say how you counted, so others can repeat it.
+  - type: textarea
+    id: finding
+    attributes:
+      label: What did you find?
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: How did you find it?
+      description: Your rule for what counts, written down before you counted; the sources; the dates you read them.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to your data or fork (optional)
+      description: A fork of this repository, a Zenodo record, or a file.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: House rules
+      options:
+        - label: I have read the house rules (CODE_OF_CONDUCT.md).
+          required: true

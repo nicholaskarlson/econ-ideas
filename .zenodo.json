@@ -1,0 +1,14 @@
+{
+  "title": "econ-ideas: How Widely Each School of Economic Thought Is Taught and Held",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "A measurement plan, codebook and data, published before any counts, for estimating how widely seven schools of thought on money and banking (public backstop, free banking and private order, monetarist, Keynesian, Austrian, public choice, and Modern Monetary Theory) are taught and held in the United States. Two questions (taught; held or used), five groups (college teachers, government economists, business economists, students, and readers who study economics on their own), each measure with its known lean, and a stratified random sample of college catalogs. Open for comment on GitHub before any counts are made. Goes with the NEKpress Economics Series.",
+  "creators": [
+    {"name": "Karlson, Nicholas Elliott"}
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": ["schools of economic thought", "economic education", "measurement plan", "codebook", "pre-registration"],
+  "communities": [{"identifier": "nekpress"}],
+  "notes": "Version 0.1 is a plan: it contains no counts. Discussion: https://github.com/nicholaskarlson/econ-ideas/discussions"
+}

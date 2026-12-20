@@ -1,0 +1,55 @@
+# Draft for the website page nekpress.ca/discuss
+
+To be published at launch, when the repositories are public (website
+drop-in W2). The site's build accepts this Markdown subset.
+
+---
+
+# Join the Discussion
+
+NEKpress books and course guides set out several schools of economic
+thought and test each by its predictions against the records. Readers
+of every school are invited to check that work, and to tell us what we
+got wrong.
+
+## Where the discussion is
+
+The discussion is on GitHub, in a repository called **econ-ideas**:
+https://github.com/nicholaskarlson/econ-ideas
+
+Its first question is how widely each school of thought is taught and
+held in the United States, and how anyone could find out fairly. The
+plan was published before any counts were made, so that readers of
+every school can object to the method first.
+
+## What GitHub is, and why we use it
+
+GitHub is a free website where people keep files in public along with a
+record of every change ever made to them. We hold the discussion there
+because the evidence sits beside the conversation: the plan, the
+codebook, the data and the programs are all in the same place, anyone
+can see every change, and anyone can copy the project and redo the work.
+Each release is also archived on Zenodo with a permanent DOI.
+
+You can read everything without an account. To post, you need a free
+GitHub account, and your user name is public.
+
+## What the buttons do
+
+- **Fork** makes your own copy, to redo a count your own way. It is the
+  best way to check us.
+- **Discussions** is the open forum.
+- **Issues** is for one specific error.
+- **Watch** sends you a notice of new activity.
+- **Star** saves the project to your list and tells us it was useful.
+  If you find it useful, please star it.
+
+## The house rules
+
+Name ideas, not tribes. No party politics. Give a source for any claim
+of fact. Disagree with claims, not people.
+
+## Errors in a course guide
+
+Each course guide has its own repository for corrections, linked from
+its page on this site and from its Zenodo record.
