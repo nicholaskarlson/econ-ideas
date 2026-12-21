@@ -37,8 +37,10 @@ labelled an adherent.
    may be quoted; later works are paraphrased.
 3. **Final.** Open for comment for at least 30 days in the Discussions
    section "Describe your school", with every objection answered in the
-   discussion. A statement that the school's readers show to be one their
-   school would not sign is rewritten, and the clock starts again.
+   discussion. A statement that the school's readers show their school
+   would not recognize as its own is rewritten, and the clock starts
+   again. Disagreements about wording are published, since no one
+   statement can win every defender's assent.
 
 A statement that cannot be made acceptable to the school's readers is
 left out, and the reason is recorded. No school is measured with a

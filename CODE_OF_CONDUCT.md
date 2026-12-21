@@ -13,7 +13,7 @@ series' own.
    motives, no remarks about anyone's character, background or
    affiliation.
 5. **Describe other schools as their own readers would.** If you state
-   what another school holds, state it in words its defenders would sign.
+   what another school holds, state it in words its defenders would recognize as theirs.
 6. **Keep it findable.** One topic per discussion, in the right section.
 
 ## Moderation

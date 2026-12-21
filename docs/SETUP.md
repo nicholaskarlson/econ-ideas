@@ -32,7 +32,7 @@ start one) and **General**. Add three, as "Open-ended discussion" format:
 | --- | --- | --- |
 | Corrections | `corrections` | A figure, source or statement that is wrong |
 | Evidence and replications | `evidence-and-replications` | Your own counts, a better source, a missing measure |
-| Describe your school | `describe-your-school` | Wording for a school's statements that its defenders would sign |
+| Describe your school | `describe-your-school` | Wording for a school's statements that its defenders would recognize as theirs |
 
 The form files in `.github/DISCUSSION_TEMPLATE/` are named for these
 slugs; if GitHub makes a different slug, rename the file to match.

@@ -8,7 +8,7 @@ lightest to the most involved.
    - **Evidence and replications:** your own counts, a better source, or
      a measure the plan leaves out.
    - **Describe your school:** wording for your school's statements that
-     its defenders would sign (see `docs/CODEBOOK.md`).
+     its defenders would recognize as theirs (see `docs/CODEBOOK.md`).
    - **General:** anything else about the plan.
 2. **Report one specific error** as an Issue: a wrong number, a broken
    link, a typo in a file.

@@ -8,12 +8,13 @@ affect are collected.
 ## 1. The questions
 
 - **Taught:** what students meet, in courses, textbooks and exams.
-- **Held or used:** what working economists accept, or use in their
-  work. A firm's forecasting model shows the methods its forecasts use,
-  and one model can combine parts of several schools; what the firm's
-  economists believe takes a separate question.
+- **Accepted:** what working economists believe.
+- **Used:** what methods their work relies on. A firm's forecasting
+  model shows the methods its forecasts use, and one model can combine
+  parts of several schools; what the firm's economists believe is the
+  second question, not this one.
 
-The two can differ, so they are measured apart.
+The three can differ, so each is measured and reported on its own.
 
 ## 2. The groups
 
@@ -24,7 +25,7 @@ side. Counts, where they exist, are in `data/frames.csv` with their
 sources, each with its own population, place and date (job titles, for
 example, are not the same as these groups).
 
-| Group | Taught | Held or used |
+| Group | Taught | Accepted, or used in work |
 | --- | --- | --- |
 | College teachers of economics | Syllabi; textbook pages; named courses in catalogs | Surveys of economists; what each school publishes |
 | Government economists (federal, state, local) | — | The models agencies publish and use |
@@ -42,7 +43,13 @@ draft.
 
 Agreeing with a statement is not the same as holding a school's theory.
 The plan reports agreement with each statement as worded, and labels no
-person, course or model an adherent of a school. Many people and texts
+person, course or model an adherent of a school. No one statement can
+win every defender's assent, so each is tried with several of the
+school's own writers and readers, disagreements about wording are
+published beside the counts, and agreement is never reported as one
+share for a whole school. Where a school's position joins two claims
+(lending to sound banks in a run, and insurance of deposits), each is
+asked separately. Many people and texts
 agree with statements from several schools, so shares need not add to
 100 per cent.
 
@@ -114,8 +121,9 @@ The only direct measure of whether a school is taught as a named course.
   (Wilson). A national figure weights the strata by their counts in the
   frame. With 25 per stratum the intervals are wide; that is reported,
   not hidden.
-- **Known lean:** most teaching of the schools happens inside general
-  courses, which a catalog does not show.
+- **Known lean:** teaching of the schools may also happen inside general
+  courses, which a catalog does not show; the content coding (4.2) will
+  estimate how much.
 
 ### 4.4 Surveys of economists
 
@@ -128,7 +136,7 @@ The only direct measure of whether a school is taught as a named course.
   and each match, with its wording side by side, is published.
 - **Known lean:** who answers may differ from who does not, and a
   statement worded by others may not be one a school's defenders would
-  sign. Where a school has objected to a survey's wording, the objection
+  recognize as theirs. Where a school has objected to a survey's wording, the objection
   is printed beside the result.
 
 ### 4.5 Models in use
@@ -154,8 +162,11 @@ The only direct measure of whether a school is taught as a named course.
   Economic Literature* codes.
 - **Known lean:** a code names a topic, not a belief. One code, E12,
   covers Keynesian, Post-Keynesian and Modern Monetary Theory work
-  together, so a sample under each code is sorted by hand, by published
-  rules, before anything is counted.
+  together, and work on a school can also sit under other codes (papers
+  on Modern Monetary Theory, for example, under E62 and B52 as well). So
+  the relevant codes are searched, and a sample under each is sorted by
+  hand, by published rules, before anything is counted; no count by code
+  is a count of adherents.
 
 ## 5. What will be reported
 
@@ -197,3 +208,8 @@ The only direct measure of whether a school is taught as a named course.
   4.2, 4.5 and 4.7 (the leans), and section 5 (no range across unlike
   measures; disagreements investigated; earlier years only where
   comparable; school-recognized questions).
+- **20 December 2026, before publication.** After the third blind read:
+  section 1 (three questions: taught, accepted, used), section 2 (the
+  table's heading), section 3 (statements tried with each school's
+  writers; joint positions asked separately), and the leans in 4.3, 4.4
+  and 4.7 (catalogs; survey wording; codes other than E12).

@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Propose wording for a statement in data/codebook.csv that your school's defenders would sign, or a new statement. Please point to a page of a work by the school's own writers.
+        Propose wording for a statement in data/codebook.csv that your school's defenders would recognize as theirs, or a new statement. Please point to a page of a work by the school's own writers.
   - type: dropdown
     id: school
     attributes:
