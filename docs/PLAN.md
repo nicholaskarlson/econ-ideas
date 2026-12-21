@@ -9,17 +9,20 @@ affect are collected.
 
 - **Taught:** what students meet, in courses, textbooks and exams.
 - **Held or used:** what working economists accept, or use in their
-  work. A forecaster shows a school in the model the firm runs as much as
-  in anything said on a survey, and one model can combine parts of
-  several schools.
+  work. A firm's forecasting model shows the methods its forecasts use,
+  and one model can combine parts of several schools; what the firm's
+  economists believe takes a separate question.
 
 The two can differ, so they are measured apart.
 
 ## 2. The groups
 
 Each group is measured on its own, and figures for different groups are
-never added together. Counts, where they exist, are in `data/frames.csv`
-with their sources.
+never added together. The groups are illustrative and partly overlap: a
+government economist may also teach, and a student may also read on the
+side. Counts, where they exist, are in `data/frames.csv` with their
+sources, each with its own population, place and date (job titles, for
+example, are not the same as these groups).
 
 | Group | Taught | Held or used |
 | --- | --- | --- |
@@ -31,14 +34,24 @@ with their sources.
 
 ## 3. Recognizing a school
 
-A course, a text, a person's answer or a model is matched to a school
-by **agreement with statements** drawn from the school's own works. The
-statements are in `data/codebook.csv`; the rules for writing, checking
-and changing them are in `docs/CODEBOOK.md`. No count is made with a
-statement that is still a draft.
+The main measure is **agreement with statements** drawn from each
+school's own works. The statements are in `data/codebook.csv`; the
+rules for writing, checking and changing them are in
+`docs/CODEBOOK.md`. No count is made with a statement that is still a
+draft.
 
-Many people and texts agree with statements from several schools, so
-shares need not add to 100 per cent. That is reported as a finding.
+Agreeing with a statement is not the same as holding a school's theory.
+The plan reports agreement with each statement as worded, and labels no
+person, course or model an adherent of a school. Many people and texts
+agree with statements from several schools, so shares need not add to
+100 per cent.
+
+Where a survey asks people to name a school, the labels are recorded as
+given, more than one may be named, and none is forced: the labels are
+ambiguous and overlap. Content (pages, courses, the equations of a
+model) is coded for the methods and topics it shows, separately from
+anyone's stated commitments, and the coding rules and the uncertain
+cases are published.
 
 Each school also has a short list of **terms** (its name, and names its
 own writers use for its central ideas) for counting pages, courses and
@@ -58,16 +71,20 @@ every figure the measure produces.
   list. The list is made by rule, not by choice: Open Syllabus's own
   most-assigned economics titles, plus every work on the series'
   "Where to read each school" list.
-- **Known lean:** only syllabi posted in public; Open Syllabus estimates
-  that it holds about 6 per cent of US courses. A title on a syllabus may
-  be there to be argued with.
+- **Known lean:** only syllabi posted in public. Open Syllabus puts its
+  coverage at around 6 per cent of the US curricular universe, cannot
+  map its syllabi to class size or enrollment, and does not know how
+  representative they are. A title on a syllabus may be there to be
+  argued with.
 
 ### 4.2 Textbook pages
 
 - **Source:** the principles textbooks most often assigned, by 4.1.
-- **What is counted:** index entries and pages for each school's terms.
-- **Known lean:** pages measure attention, not agreement. A textbook can
-  give a school a page in order to criticize it.
+- **What is counted:** index entries and pages for each school's terms:
+  the space each school is given in the books sampled.
+- **Known lean:** space measures attention, not agreement, and not what
+  students actually read. A textbook can give a school a page in order
+  to criticize it.
 
 ### 4.3 College catalogs: a random sample
 
@@ -119,8 +136,8 @@ The only direct measure of whether a school is taught as a named course.
 - **Sources:** the published documentation of models used by public
   agencies and of commercial forecasting models, where published.
 - **What is recorded:** which codebook statements each model builds in.
-- **Known lean:** only published models; a model is a tool, and its
-  users may hold other views.
+- **Known lean:** only published models; a model shows the methods in
+  use, not its users' beliefs, and its users may hold other views.
 
 ### 4.6 Attention
 
@@ -135,19 +152,27 @@ The only direct measure of whether a school is taught as a named course.
 
 - **Source:** working papers and articles classified by *Journal of
   Economic Literature* codes.
-- **Known lean:** one code, E12, covers Keynesian, Post-Keynesian and
-  Modern Monetary Theory work together, so a sample under each code is
-  sorted by hand before anything is counted.
+- **Known lean:** a code names a topic, not a belief. One code, E12,
+  covers Keynesian, Post-Keynesian and Modern Monetary Theory work
+  together, so a sample under each code is sorted by hand, by published
+  rules, before anything is counted.
 
 ## 5. What will be reported
 
-- For each group and each school, a range across the measures, not a
-  single number.
+- Each measure on its own, with its unit, population, date and
+  uncertainty. A range is given only for measures of the same quantity
+  with comparable denominators; a survey share, a page share and a
+  syllabus count are never made the two ends of one range.
 - No totals across groups.
-- Where measures disagree, the disagreement is reported as a finding.
-- Earlier years, with the same tools, where the records allow.
-- Every school measured with the same instruments. No labels for today's
-  political camps.
+- Where measures disagree, the report says so, and asks first whether
+  the disagreement comes from different populations, different concepts
+  (teaching, use, attention and belief are different things) or error in
+  measurement, before reading anything into it.
+- Earlier years only where the questions and populations can be shown
+  to be comparable; other rounds are given as historical context.
+- The same rules of sampling and reporting for every school, with
+  questions each school recognizes beside the common ones. No labels for
+  today's political camps.
 - Every figure with its source, the date it was read and the program
   that computed it.
 
@@ -164,4 +189,11 @@ The only direct measure of whether a school is taught as a named course.
 
 ## Changes
 
-None yet.
+- **20 December 2026, before publication.** After the second blind read
+  of the course guide, which questioned several claims on its page on
+  teaching and holding: section 1 (models and beliefs), section 2
+  (overlapping groups), section 3 (agreement is not adherence;
+  self-labels; content coded apart from commitments), sections 4.1,
+  4.2, 4.5 and 4.7 (the leans), and section 5 (no range across unlike
+  measures; disagreements investigated; earlier years only where
+  comparable; school-recognized questions).

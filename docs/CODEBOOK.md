@@ -17,14 +17,21 @@ Each school is recognized by agreement with a few statements, in
 | `check_against` | The school's own work the statement must be checked against |
 | `status` | `draft`, `checked` or `final` |
 
-Two control statements (`C1`, `C2`) express what the series says every
-school agrees on. They test the method: if a measure finds wide
-disagreement on them, the measure is suspect.
+Two control statements (`C1`, `C2`) are ones the series expects readers
+of every school to accept. They test the method: if a measure finds wide
+disagreement on them, the measure, or the control, is suspect. (An
+earlier draft of `C2`, "Banks are fragile", was withdrawn before
+publication: free banking disputes that banks are fragile by nature.)
+
+Agreement with a statement is not adherence to a school. Counts report
+agreement with each statement as worded; no person, course or model is
+labelled an adherent.
 
 ## How a statement becomes final
 
-1. **Draft.** Written from the series' own summary of the school. Every
-   statement in version 0.1 is a draft.
+1. **Draft.** Written from the series' own summary of the school, as
+   revised after the course guide's second blind read. Every statement
+   in version 0.1 is a draft.
 2. **Checked.** Matched to a page of a work by the school's own writers,
    with the page recorded in `check_against`. Works of 1930 or earlier
    may be quoted; later works are paraphrased.

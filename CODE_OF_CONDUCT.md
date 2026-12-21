@@ -3,8 +3,8 @@
 This is a place to argue about evidence. The rules are the NEKpress
 series' own.
 
-1. **Name ideas, not tribes.** Discuss claims and the schools that make
-   them. Labels for today's political camps are not used here.
+1. **Discuss claims and evidence, not people or affiliations.** Labels
+   for today's political camps are not used here.
 2. **No party politics.** Parties, candidates and elections are off
    topic, whatever school they appeal to.
 3. **Give a source for any claim of fact,** precise enough that another

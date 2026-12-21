@@ -17,9 +17,11 @@ come after the plan has been open for comment (see `docs/PLAN.md`).
 
 ## A note before the numbers
 
-How many people teach or hold a view says nothing about whether it is
-right. The series tests each school by its predictions against the
-records, not by its following.
+How widely a view is taught or held does not establish that it is
+right; the reasons and evidence behind its acceptance have to be weighed
+on their own. The series compares each school's stated predictions with
+the records, and says where the records cannot tell the explanations
+apart.
 
 Every count rests on choices: what counts as teaching a school, whose
 syllabi are sampled, how a survey question is worded. Reasonable people
@@ -47,16 +49,17 @@ objection is recorded beside it.
   the data, and run the checks again. It is the best way to check this
   work.
 - **Watch** to be told of new activity; **Star** to save the repository
-  to your list and to show it was useful. If you find the work useful,
-  please star it.
+  to your list and show its author that you are interested. A star is a
+  bookmark, not a sign of agreement. If you would like to follow the
+  work, please star it.
 
 New to GitHub? Read `docs/WHY_GITHUB.md` first. You can read everything
 without an account; to post, you need a free GitHub account, and your
 user name is public.
 
-**House rules** (the series' own): name ideas, not tribes; no party
-politics; give a source for any claim of fact; disagree with claims, not
-people. See `CODE_OF_CONDUCT.md` and `CONTRIBUTING.md`.
+**House rules** (the series' own): discuss claims and evidence, not
+people or affiliations; no party politics; give a source for any claim
+of fact. See `CODE_OF_CONDUCT.md` and `CONTRIBUTING.md`.
 
 If you publish your own counts or replications on Zenodo, you can submit
 them to the NEKpress Research community: https://zenodo.org/communities/nekpress.

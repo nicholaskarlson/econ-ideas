@@ -1,5 +1,5 @@
 key,group,value,unit,as_of,source,url,read
-econ_teachers,College teachers of economics,12210,people (employment estimate),May 2023,"Bureau of Labor Statistics, Occupational Employment and Wages, 25-1063 Economics Teachers, Postsecondary",https://www.bls.gov/oes/2023/may/oes251063.htm,2026-12-20
+econ_teachers,College teachers of economics,12210,people (US national employment estimate; the industry rows need not add to it),May 2023,"Bureau of Labor Statistics, Occupational Employment and Wages, 25-1063 Economics Teachers, Postsecondary",https://www.bls.gov/oes/2023/may/oes251063.htm,2026-12-20
 econ_teachers_colleges,College teachers of economics,10830,people at colleges universities and professional schools,May 2023,"Bureau of Labor Statistics, Occupational Employment and Wages, 25-1063, industry profile",https://www.bls.gov/oes/2023/may/oes251063.htm,2026-12-20
 econ_teachers_junior,College teachers of economics,1360,people at junior colleges,May 2023,"Bureau of Labor Statistics, Occupational Employment and Wages, 25-1063, industry profile",https://www.bls.gov/oes/2023/may/oes251063.htm,2026-12-20
 economists_jobs,Government and business economists,18600,jobs,2025,"Bureau of Labor Statistics, Occupational Outlook Handbook, Economists, Work Environment",https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm,2026-12-20

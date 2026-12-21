@@ -8,7 +8,7 @@ drop-in W2). The site's build accepts this Markdown subset.
 # Join the Discussion
 
 NEKpress books and course guides set out several schools of economic
-thought and test each by its predictions against the records. Readers
+thought and compare each school's predictions with the records. Readers
 of every school are invited to check that work, and to tell us what we
 got wrong.
 
@@ -24,12 +24,13 @@ every school can object to the method first.
 
 ## What GitHub is, and why we use it
 
-GitHub is a free website where people keep files in public along with a
-record of every change ever made to them. We hold the discussion there
-because the evidence sits beside the conversation: the plan, the
+GitHub is a free website where people keep files in public, together
+with a public record of each change saved there. We hold the discussion
+there because the evidence sits beside the conversation: the plan, the
 codebook, the data and the programs are all in the same place, anyone
-can see every change, and anyone can copy the project and redo the work.
-Each release is also archived on Zenodo with a permanent DOI.
+can see when a file changed, and anyone can copy the project and redo
+the work. Each release is also archived on Zenodo with a permanent DOI,
+as a fixed copy.
 
 You can read everything without an account. To post, you need a free
 GitHub account, and your user name is public.
@@ -41,13 +42,14 @@ GitHub account, and your user name is public.
 - **Discussions** is the open forum.
 - **Issues** is for one specific error.
 - **Watch** sends you a notice of new activity.
-- **Star** saves the project to your list and tells us it was useful.
-  If you find it useful, please star it.
+- **Star** saves the project to your list and shows us you are
+  interested; it is a bookmark, not a sign of agreement. If you would
+  like to follow the work, please star it.
 
 ## The house rules
 
-Name ideas, not tribes. No party politics. Give a source for any claim
-of fact. Disagree with claims, not people.
+Discuss claims and evidence, not people or affiliations. No party
+politics. Give a source for any claim of fact.
 
 ## Errors in a course guide
 
